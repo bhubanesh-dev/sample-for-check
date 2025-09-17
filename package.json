@@ -1,0 +1,21 @@
+{
+  "name": "sample",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/bhubanesh-dev/sample-for-check#readme",
+  "bugs": {
+    "url": "https://github.com/bhubanesh-dev/sample-for-check/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhubanesh-dev/sample-for-check.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
